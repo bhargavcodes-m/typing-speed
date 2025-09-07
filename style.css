@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  padding: 10px;
+}
+
+.wrapper {
+  width: 800px;
+  max-width: 100%;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  text-align: center;
+  color: #fff;
+}
+
+.game-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.wrapper .input-field {
+  opacity: 0;
+  position: absolute;
+  z-index: -99;
+}
+
+.content-box {
+  padding: 20px;
+  border-radius: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.typing-text p {
+  font-size: 20px;
+  line-height: 1.8;
+  color: #f0f0f0;
+  word-spacing: 3px;
+}
+
+.typing-text p span.active {
+  color: #ffdf6c;
+  font-weight: bold;
+  border-bottom: 2px solid #ffdf6c;
+  animation: blink 0.8s infinite;
+}
+
+.typing-text p span.correct {
+  color: #4caf50;
+  font-weight: 600;
+}
+
+.typing-text p span.incorrect {
+  color: #ff5252;
+  background: rgba(255, 82, 82, 0.2);
+  border-radius: 4px;
+}
+
+@keyframes blink {
+  50% { opacity: 0.5; }
+}
+
+.content-box .content {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding-top: 15px;
+}
+
+.result-details {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: calc(100% - 140px);
+}
+
+.result-details li {
+  list-style: none;
+  margin: 10px;
+  font-size: 16px;
+  color: #fff;
+}
+
+.content button {
+  padding: 1px 20px 30px 20px;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.content button:hover {
+  background: linear-gradient(135deg, #fad0c4, #ff9a9e);
+  transform: translateY(-2px);
+}
